@@ -5,7 +5,7 @@ export default function Home() {
     <div className="mx-auto flex w-full max-w-3xl flex-1 flex-col items-center justify-center gap-12 px-6">
       <h1 className="text-4xl font-bold tracking-tight">Flibbertigibbet</h1>
       <p className="max-w-md text-center text-zinc-500 dark:text-zinc-400">
-        A playground for playing with Next.js features like ISR.
+        Flibbertigibbet is a playground for noodling on Next.js features like ISR and PPR. Call me a will-o’-the-wisp if you want, but sometimes I like to play around with code.
       </p>
       <nav className="flex flex-col gap-4 sm:flex-row">
         <Link
